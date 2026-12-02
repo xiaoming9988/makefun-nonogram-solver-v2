@@ -1,5 +1,9 @@
 # Nonogram solver — make.fun entry
 
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/xiaoming9988/makefun-nonogram-solver-v2/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/xiaoming9988/makefun-nonogram-solver-v2/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+
 Entry for **Build the best nonogram solver, 2 December 2026**
 (https://make.fun/bounty/nonogram-solver-01-run-20261202): one program that
 solves 10 drawn nonogram puzzles in a single run of at most 60 seconds.
